@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Install HSNomad on your iPad</title>
+<meta name="description" content="Put HSNomad on your iPad from your own Mac, step by step.">
+<link rel="icon" href="logo.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<header>
+<h1>Install HSNomad on your iPad</h1>
+<p class="lead">You need a Mac with the HSNomad project, a USB cable and an Apple account. A free account is enough.</p>
+<p class="soft">HSNomad isn't in the App Store and the project isn't offered for download, so this guide is for people who already have it.</p>
+</header>
+
+<div id="guide">
+<ul class="dots" aria-label="Steps"></ul>
+<ol class="steps">
+
+<li class="step" id="step-1">
+<p class="count">Step 1 of 7</p>
+<h2>Sign in to Xcode</h2>
+<ol>
+<li>Install <strong>Xcode</strong> from the Mac App Store and open it once.</li>
+<li>Choose <strong>Xcode → Settings → Accounts</strong>, click <strong>+</strong> and choose <strong>Apple Account</strong>.</li>
+<li>Sign in.</li>
+</ol>
+<p class="note">Xcode needs a lot of disk space, and it may also download support for your version of iPadOS.</p>
+</li>
+
+<li class="step" id="step-2">
+<p class="count">Step 2 of 7</p>
+<h2>Choose your team</h2>
+<ol>
+<li>Open <strong>HearthstoneStats.xcodeproj</strong> in Xcode.</li>
+<li>Click the blue project icon at the top of the left sidebar, then the app under <strong>Targets</strong>.</li>
+<li>Under <strong>Signing &amp; Capabilities</strong>, turn on <strong>Automatically manage signing</strong> and set <strong>Team</strong> to your name.</li>
+</ol>
+<div class="mock" role="img" aria-label="Drawing of the signing settings, with Team set to your name."><b>Signing &amp; Capabilities</b><div>Automatically manage signing <i></i></div><div class="on">Team <span>Your name (Personal Team)</span></div></div>
+<p class="caption">Drawing, not a screenshot. A warning about missing devices goes away once your iPad is connected.</p>
+</li>
+
+<li class="step" id="step-3">
+<p class="count">Step 3 of 7</p>
+<h2>Connect your iPad</h2>
+<ol>
+<li>Unlock the iPad and connect it straight to the Mac, not through a hub.</li>
+<li>Tap <strong>Trust</strong> on the iPad and enter your passcode.</li>
+<li>Check that the iPad shows up in the Finder sidebar.</li>
+</ol>
+<p class="note">Not there? Try another cable first. Many cables only charge.</p>
+</li>
+
+<li class="step" id="step-4">
+<p class="count">Step 4 of 7</p>
+<h2>Turn on Developer Mode</h2>
+<ol>
+<li>On the iPad, open <strong>Settings → Privacy &amp; Security</strong> and scroll all the way down to <strong>Developer Mode</strong>.</li>
+<li>Turn it on and tap <strong>Restart</strong>.</li>
+<li>After the restart, unlock the iPad, tap <strong>Turn On</strong> and enter your passcode.</li>
+</ol>
+<div class="mock" role="img" aria-label="Drawing of the iPad settings, with Developer Mode turned on."><b>Privacy &amp; Security</b><div>Lockdown Mode <span>Off</span></div><div class="on">Developer Mode <i></i></div></div>
+<p class="caption">Drawing, not a screenshot.</p>
+<p class="note">Don't see it? In Xcode, open <strong>Window → Devices and Simulators</strong> and click your iPad. Then close Settings on the iPad completely and open it again. Developer Mode makes the iPad a little less protected, so turn it off when you no longer use HSNomad.</p>
+</li>
+
+<li class="step" id="step-5">
+<p class="count">Step 5 of 7</p>
+<h2>Install the app</h2>
+<ol>
+<li>In Xcode, choose <strong>Product → Scheme → Edit Scheme</strong>. Under <strong>Run</strong>, set <strong>Build Configuration</strong> to <strong>Release</strong>. The Debug version is too slow to read a match while you play.</li>
+<li>Choose your iPad at the top of the window and press <strong>▶</strong>.</li>
+<li>If the iPad doesn't trust the app yet, open <strong>Settings → General → VPN &amp; Device Management</strong>, tap your Apple account and tap <strong>Trust</strong>. The iPad has to be online for this.</li>
+</ol>
+<div class="mock" role="img" aria-label="Drawing of the iPad settings, with your account under Developer App."><b>VPN &amp; Device Management</b><div class="on">Developer App <span>Your Apple account</span></div></div>
+<p class="caption">Drawing, not a screenshot.</p>
+</li>
+
+<li class="step" id="step-6">
+<p class="count">Step 6 of 7</p>
+<h2>Record your first match</h2>
+<ol>
+<li>Open HSNomad, press <strong>Record</strong> and choose the whole screen. Allow notifications, so HSNomad can warn you if recording stops.</li>
+<li>Switch to Hearthstone before you choose your deck, so HSNomad can read its name.</li>
+<li>After the match, stay on the end screen until you see your rank. Then open HSNomad again.</li>
+</ol>
+<img class="shot" src="install-settings.jpg" width="1372" height="896" loading="lazy" alt="HSNomad's Settings on the iPad.">
+<p class="caption">The first match takes longer, because HSNomad downloads the card pictures once. Keep at least 5 GB free.</p>
+</li>
+
+<li class="step" id="step-7">
+<p class="count">Step 7 of 7</p>
+<h2>Start with the game</h2>
+<p>This is optional. A shortcut can open HSNomad's recording screen whenever you open Hearthstone.</p>
+<ol>
+<li>In <strong>Shortcuts</strong>, tap <strong>+</strong>.</li>
+<li>Tap <strong>Automation</strong> and add <strong>App</strong>.</li>
+</ol>
+<img class="shot" src="install-shortcut-1.jpg" width="1372" height="896" loading="lazy" alt="A new shortcut in the Shortcuts app with the App automation added.">
+<ol start="3">
+<li>Tap the word <strong>App</strong> in the shortcut and choose <strong>Hearthstone</strong>.</li>
+<li>Search for <strong>Record Hearthstone</strong> and add it.</li>
+<li>Tap the back arrow. The shortcut is saved.</li>
+</ol>
+<img class="shot" src="install-shortcut-2.jpg" width="1372" height="896" loading="lazy" alt="The finished shortcut: when the app is opened, Record Hearthstone.">
+<p class="caption">This example uses Files. Yours says Hearthstone.</p>
+<p class="note"><strong>With a free Apple account, the app stops opening after 7 days.</strong> Connect the iPad and press ▶ in Xcode again. Don't delete the app first, or you lose the matches that aren't in Google Drive.</p>
+</li>
+</ol>
+
+<div class="moves"><button class="button quiet" type="button" id="back">Back</button><button class="button" type="button" id="next">Next</button></div>
+</div>
+
+<footer>
+<p><a href="index.html">About HSNomad</a> · <a href="privacy.html">Privacy policy</a></p>
+<p>HSNomad is a fan project. It is not made or endorsed by Blizzard Entertainment or Apple.</p>
+</footer>
+</main>
+<script>
+(() => {
+  const guide = document.getElementById('guide'), steps = [...guide.querySelectorAll('.step')], dots = guide.querySelector('.dots')
+  const back = document.getElementById('back'), next = document.getElementById('next')
+  steps.forEach((s, i) => {
+    const li = document.createElement('li'), a = document.createElement('a')
+    a.href = '#' + s.id; a.textContent = i + 1; a.setAttribute('aria-label', 'Step ' + (i + 1) + ': ' + s.querySelector('h2').textContent)
+    li.append(a); dots.append(li); s.querySelector('h2').tabIndex = -1
+  })
+  const at = () => Math.max(0, steps.findIndex(s => '#' + s.id === location.hash))
+  const show = moved => {
+    const n = at()
+    steps.forEach((s, i) => s.classList.toggle('now', i === n))
+    dots.querySelectorAll('a').forEach((a, i) => i === n ? a.setAttribute('aria-current', 'step') : a.removeAttribute('aria-current'))
+    back.disabled = n === 0; next.disabled = n === steps.length - 1
+    if (moved) { guide.scrollIntoView(); steps[n].querySelector('h2').focus({ preventScroll: true }) }
+  }
+  back.onclick = () => { location.hash = steps[at() - 1].id }
+  next.onclick = () => { location.hash = steps[at() + 1].id }
+  addEventListener('hashchange', () => show(true))
+  guide.classList.add('wizard'); show(false)
+})()
+</script>
+</body>
+</html>
